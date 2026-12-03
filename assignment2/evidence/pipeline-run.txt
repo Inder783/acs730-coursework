@@ -1,0 +1,335 @@
+configure	Set up job	﻿2026-12-03T18:23:04.4924285Z Current runner version: '2.338.2'
+configure	Set up job	2026-12-03T18:23:04.4950250Z ##[group]Runner Image Provisioner
+configure	Set up job	2026-12-03T18:23:04.4951210Z Hosted Compute Agent
+configure	Set up job	2026-12-03T18:23:04.4951964Z Version: 20261111.635
+configure	Set up job	2026-12-03T18:23:04.4952636Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+configure	Set up job	2026-12-03T18:23:04.4953795Z Build Date: 2026-11-11T01:49:01Z
+configure	Set up job	2026-12-03T18:23:04.4954633Z Worker ID: {49a592fb-675a-4f1a-bb2f-fc559c2c25ae}
+configure	Set up job	2026-12-03T18:23:04.4955367Z Region: westcentralus
+configure	Set up job	2026-12-03T18:23:04.4956039Z Cloud: Azure
+configure	Set up job	2026-12-03T18:23:04.4956637Z ##[endgroup]
+configure	Set up job	2026-12-03T18:23:04.4958239Z ##[group]Operating System
+configure	Set up job	2026-12-03T18:23:04.4958973Z Ubuntu
+configure	Set up job	2026-12-03T18:23:04.4959598Z 26.04.1
+configure	Set up job	2026-12-03T18:23:04.4960146Z LTS
+configure	Set up job	2026-12-03T18:23:04.4960686Z ##[endgroup]
+configure	Set up job	2026-12-03T18:23:04.4961347Z ##[group]Runner Image
+configure	Set up job	2026-12-03T18:23:04.4962040Z Image: ubuntu-26.04
+configure	Set up job	2026-12-03T18:23:04.4963228Z Version: 20261129.15.1
+configure	Set up job	2026-12-03T18:23:04.4964429Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+configure	Set up job	2026-12-03T18:23:04.4966342Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+configure	Set up job	2026-12-03T18:23:04.4967372Z ##[endgroup]
+configure	Set up job	2026-12-03T18:23:04.4968575Z ##[group]GITHUB_TOKEN Permissions
+configure	Set up job	2026-12-03T18:23:04.4970695Z Contents: read
+configure	Set up job	2026-12-03T18:23:04.4971512Z Metadata: read
+configure	Set up job	2026-12-03T18:23:04.4972106Z ##[endgroup]
+configure	Set up job	2026-12-03T18:23:04.4974612Z Secret source: Actions
+configure	Set up job	2026-12-03T18:23:04.4975666Z Cache mode: write
+configure	Set up job	2026-12-03T18:23:04.4976428Z Prepare workflow directory
+configure	Set up job	2026-12-03T18:23:04.5466104Z Prepare all required actions
+configure	Set up job	2026-12-03T18:23:04.5538311Z Getting action download info
+configure	Set up job	2026-12-03T18:23:04.9952757Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+configure	Set up job	2026-12-03T18:23:05.0990786Z Download action repository 'aws-actions/configure-aws-credentials@v4' (SHA:7474bc4690e29a8392af63c5b98e7449536d5c3a)
+configure	Set up job	2026-12-03T18:23:05.5800986Z Download action repository 'hashicorp/setup-terraform@v3' (SHA:b9cd54a3c349d3f38e8881555d616ced269862dd)
+configure	Set up job	2026-12-03T18:23:06.1584500Z Complete job name: configure
+configure	Run actions/checkout@v4	﻿2026-12-03T18:23:06.2696827Z ##[group]Run actions/checkout@v4
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.2698334Z with:
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.2699278Z   repository: Inder783/acs730-coursework
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.2708473Z   token: ***
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.2709379Z   ssh-strict: true
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.2710294Z   ssh-user: git
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.2711241Z   persist-credentials: true
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.2712262Z   clean: true
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.2713315Z   sparse-checkout-cone-mode: true
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.2714426Z   fetch-depth: 1
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.2715328Z   fetch-tags: false
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.2716269Z   show-progress: true
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.2717218Z   lfs: false
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.2718098Z   submodules: false
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.2719064Z   set-safe-directory: true
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.2720145Z   allow-unsafe-pr-checkout: false
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.2721509Z env:
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.2722375Z   AWS_REGION: us-east-1
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.2723535Z   TF_IN_AUTOMATION: true
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.2724537Z ##[endgroup]
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.5980698Z Syncing repository: Inder783/acs730-coursework
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.5985463Z ##[group]Getting Git version info
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.5988080Z Working directory is '/home/runner/work/acs730-coursework/acs730-coursework'
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.5992213Z [command]/usr/bin/git version
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.5994631Z git version 2.56.1
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.6012538Z ##[endgroup]
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.6024182Z Temporarily overriding HOME='/home/runner/work/_temp/4a4f0db0-7a07-4182-af54-e11cf88e3291' before making global git config changes
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.6035453Z Adding repository directory to the temporary git global config as a safe directory
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.6041670Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/acs730-coursework/acs730-coursework
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.6130726Z Deleting the contents of '/home/runner/work/acs730-coursework/acs730-coursework'
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.6137369Z ##[group]Initializing the repository
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.6144262Z [command]/usr/bin/git init /home/runner/work/acs730-coursework/acs730-coursework
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.6284780Z hint: Using 'master' as the name for the initial branch. This default branch name
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.6287409Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.6289475Z hint: to use in all of your new repositories, which will suppress this warning,
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.6291268Z hint: call:
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.6292116Z hint:
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.6293491Z hint: 	git config --global init.defaultBranch <name>
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.6294904Z hint:
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.6296095Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.6299046Z hint: 'development'. The just-created branch can be renamed via this command:
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.6301765Z hint:
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.6303464Z hint: 	git branch -m <name>
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.6304516Z hint:
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.6305899Z hint: Disable this message with "git config set advice.defaultBranchName false"
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.6308247Z Initialized empty Git repository in /home/runner/work/acs730-coursework/acs730-coursework/.git/
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.6331120Z [command]/usr/bin/git remote add origin https://github.com/Inder783/acs730-coursework
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.6418213Z ##[endgroup]
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.6420956Z ##[group]Disabling automatic garbage collection
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.6429644Z [command]/usr/bin/git config --local gc.auto 0
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.6469037Z ##[endgroup]
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.6472488Z ##[group]Setting up auth
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.6475980Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.6514550Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.7045869Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.7086579Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.7371036Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.7410062Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.7711704Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.7753323Z ##[endgroup]
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.7755061Z ##[group]Fetching the repository
+configure	Run actions/checkout@v4	2026-12-03T18:23:06.7764172Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +8be7b7eadf45f3149933b07f0127a1071c5a2e66:refs/remotes/origin/main
+configure	Run actions/checkout@v4	2026-12-03T18:23:07.4500778Z From https://github.com/Inder783/acs730-coursework
+configure	Run actions/checkout@v4	2026-12-03T18:23:07.4518464Z  * [new ref]         8be7b7eadf45f3149933b07f0127a1071c5a2e66 -> origin/main
+configure	Run actions/checkout@v4	2026-12-03T18:23:07.4520141Z ##[endgroup]
+configure	Run actions/checkout@v4	2026-12-03T18:23:07.4520672Z ##[group]Determining the checkout info
+configure	Run actions/checkout@v4	2026-12-03T18:23:07.4521259Z ##[endgroup]
+configure	Run actions/checkout@v4	2026-12-03T18:23:07.4521615Z [command]/usr/bin/git sparse-checkout disable
+configure	Run actions/checkout@v4	2026-12-03T18:23:07.4587300Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+configure	Run actions/checkout@v4	2026-12-03T18:23:07.4619934Z ##[group]Checking out the ref
+configure	Run actions/checkout@v4	2026-12-03T18:23:07.4624754Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+configure	Run actions/checkout@v4	2026-12-03T18:23:07.4916840Z Switched to a new branch 'main'
+configure	Run actions/checkout@v4	2026-12-03T18:23:07.4922576Z branch 'main' set up to track 'origin/main'.
+configure	Run actions/checkout@v4	2026-12-03T18:23:07.4931378Z ##[endgroup]
+configure	Run actions/checkout@v4	2026-12-03T18:23:07.4987158Z [command]/usr/bin/git log -1 --format=%H
+configure	Run actions/checkout@v4	2026-12-03T18:23:07.5014335Z 8be7b7eadf45f3149933b07f0127a1071c5a2e66
+configure	Install Ansible, AWS collections and boto3	﻿2026-12-03T18:23:07.5350765Z ##[group]Run python3 -m pip install --quiet "ansible-core==2.16.20" boto3 botocore
+configure	Install Ansible, AWS collections and boto3	2026-12-03T18:23:07.5351880Z ^[[36;1mpython3 -m pip install --quiet "ansible-core==2.16.20" boto3 botocore^[[0m
+configure	Install Ansible, AWS collections and boto3	2026-12-03T18:23:07.5352593Z ^[[36;1mansible-galaxy collection install -r ../ansible/requirements.yml^[[0m
+configure	Install Ansible, AWS collections and boto3	2026-12-03T18:23:07.5391175Z shell: /usr/bin/bash -e {0}
+configure	Install Ansible, AWS collections and boto3	2026-12-03T18:23:07.5391573Z env:
+configure	Install Ansible, AWS collections and boto3	2026-12-03T18:23:07.5391867Z   AWS_REGION: us-east-1
+configure	Install Ansible, AWS collections and boto3	2026-12-03T18:23:07.5392216Z   TF_IN_AUTOMATION: true
+configure	Install Ansible, AWS collections and boto3	2026-12-03T18:23:07.5392548Z ##[endgroup]
+configure	Install Ansible, AWS collections and boto3	2026-12-03T18:23:37.7514638Z Starting galaxy collection install process
+configure	Install Ansible, AWS collections and boto3	2026-12-03T18:23:37.7515487Z Process install dependency map
+configure	Install Ansible, AWS collections and boto3	2026-12-03T18:23:37.7516238Z Starting collection install process
+configure	Install Ansible, AWS collections and boto3	2026-12-03T18:23:37.7518310Z Downloading https://galaxy.ansible.com/api/v3/plugin/ansible/content/published/collections/artifacts/amazon-aws-8.2.1.tar.gz to /home/runner/.ansible/tmp/ansible-local-2512sfzzqf9c/tmp6xb1hd0_/amazon-aws-8.2.1-ctip7vcx
+configure	Install Ansible, AWS collections and boto3	2026-12-03T18:23:37.7520859Z Installing 'amazon.aws:8.2.1' to '/home/runner/.ansible/collections/ansible_collections/amazon/aws'
+configure	Install Ansible, AWS collections and boto3	2026-12-03T18:23:37.7522070Z amazon.aws:8.2.1 was installed successfully
+configure	Install Ansible, AWS collections and boto3	2026-12-03T18:23:37.7524159Z Downloading https://galaxy.ansible.com/api/v3/plugin/ansible/content/published/collections/artifacts/community-aws-8.0.0.tar.gz to /home/runner/.ansible/tmp/ansible-local-2512sfzzqf9c/tmp6xb1hd0_/community-aws-8.0.0-u8rnq00b
+configure	Install Ansible, AWS collections and boto3	2026-12-03T18:23:37.7526220Z Installing 'community.aws:8.0.0' to '/home/runner/.ansible/collections/ansible_collections/community/aws'
+configure	Install Ansible, AWS collections and boto3	2026-12-03T18:23:37.7526825Z community.aws:8.0.0 was installed successfully
+configure	Install the SSM Session Manager plugin	﻿2026-12-03T18:23:37.8075754Z ##[group]Run curl -sSfL -o /tmp/ssm.deb "https://s3.amazonaws.com/session-manager-downloads/plugin/latest/ubuntu_64bit/session-manager-plugin.deb"
+configure	Install the SSM Session Manager plugin	2026-12-03T18:23:37.8076967Z ^[[36;1mcurl -sSfL -o /tmp/ssm.deb "https://s3.amazonaws.com/session-manager-downloads/plugin/latest/ubuntu_64bit/session-manager-plugin.deb"^[[0m
+configure	Install the SSM Session Manager plugin	2026-12-03T18:23:37.8077653Z ^[[36;1msudo dpkg -i /tmp/ssm.deb^[[0m
+configure	Install the SSM Session Manager plugin	2026-12-03T18:23:37.8077988Z ^[[36;1msession-manager-plugin --version^[[0m
+configure	Install the SSM Session Manager plugin	2026-12-03T18:23:37.8110382Z shell: /usr/bin/bash -e {0}
+configure	Install the SSM Session Manager plugin	2026-12-03T18:23:37.8110652Z env:
+configure	Install the SSM Session Manager plugin	2026-12-03T18:23:37.8110896Z   AWS_REGION: us-east-1
+configure	Install the SSM Session Manager plugin	2026-12-03T18:23:37.8111137Z   TF_IN_AUTOMATION: true
+configure	Install the SSM Session Manager plugin	2026-12-03T18:23:37.8111385Z ##[endgroup]
+configure	Install the SSM Session Manager plugin	2026-12-03T18:23:39.4001153Z (Reading database ... 214387 files and directories currently installed.)
+configure	Install the SSM Session Manager plugin	2026-12-03T18:23:39.4046195Z Preparing to unpack /tmp/ssm.deb ...
+configure	Install the SSM Session Manager plugin	2026-12-03T18:23:39.4185088Z Start removing session-manager-plugin
+configure	Install the SSM Session Manager plugin	2026-12-03T18:23:39.4234877Z Preparing for install
+configure	Install the SSM Session Manager plugin	2026-12-03T18:23:39.4247936Z Unpacking session-manager-plugin (1.2.896.0-1) over (1.2.896.0-1) ...
+configure	Install the SSM Session Manager plugin	2026-12-03T18:23:39.5111025Z Session-manager-plugin removed
+configure	Install the SSM Session Manager plugin	2026-12-03T18:23:39.5225833Z Setting up session-manager-plugin (1.2.896.0-1) ...
+configure	Install the SSM Session Manager plugin	2026-12-03T18:23:39.5509384Z Creating symbolic link for session-manager-plugin
+configure	Install the SSM Session Manager plugin	2026-12-03T18:23:39.5778774Z 1.2.896.0
+configure	Configure AWS credentials	﻿2026-12-03T18:23:39.5887015Z ##[group]Run aws-actions/configure-aws-credentials@v4
+configure	Configure AWS credentials	2026-12-03T18:23:39.5887455Z with:
+configure	Configure AWS credentials	2026-12-03T18:23:39.5887890Z   aws-access-key-id: ***
+configure	Configure AWS credentials	2026-12-03T18:23:39.5888300Z   aws-secret-access-key: ***
+configure	Configure AWS credentials	2026-12-03T18:23:39.5891941Z   aws-session-token: ***
+configure	Configure AWS credentials	2026-12-03T18:23:39.5892200Z   aws-region: us-east-1
+configure	Configure AWS credentials	2026-12-03T18:23:39.5892447Z   audience: sts.amazonaws.com
+configure	Configure AWS credentials	2026-12-03T18:23:39.5892715Z   output-env-credentials: true
+configure	Configure AWS credentials	2026-12-03T18:23:39.5892967Z env:
+configure	Configure AWS credentials	2026-12-03T18:23:39.5893424Z   AWS_REGION: us-east-1
+configure	Configure AWS credentials	2026-12-03T18:23:39.5893668Z   TF_IN_AUTOMATION: true
+configure	Configure AWS credentials	2026-12-03T18:23:39.5893905Z ##[endgroup]
+configure	Configure AWS credentials	2026-12-03T18:23:39.9185646Z Proceeding with IAM user credentials
+configure	Run hashicorp/setup-terraform@v3	﻿2026-12-03T18:23:39.9321953Z ##[group]Run hashicorp/setup-terraform@v3
+configure	Run hashicorp/setup-terraform@v3	2026-12-03T18:23:39.9322299Z with:
+configure	Run hashicorp/setup-terraform@v3	2026-12-03T18:23:39.9322507Z   terraform_version: 1.10.3
+configure	Run hashicorp/setup-terraform@v3	2026-12-03T18:23:39.9322765Z   terraform_wrapper: false
+configure	Run hashicorp/setup-terraform@v3	2026-12-03T18:23:39.9323297Z   cli_config_credentials_hostname: app.terraform.io
+configure	Run hashicorp/setup-terraform@v3	2026-12-03T18:23:39.9323624Z env:
+configure	Run hashicorp/setup-terraform@v3	2026-12-03T18:23:39.9323827Z   AWS_REGION: us-east-1
+configure	Run hashicorp/setup-terraform@v3	2026-12-03T18:23:39.9324260Z   TF_IN_AUTOMATION: true
+configure	Run hashicorp/setup-terraform@v3	2026-12-03T18:23:39.9324501Z   AWS_DEFAULT_REGION: us-east-1
+configure	Run hashicorp/setup-terraform@v3	2026-12-03T18:23:39.9324879Z   AWS_ACCESS_KEY_ID: ***
+configure	Run hashicorp/setup-terraform@v3	2026-12-03T18:23:39.9325219Z   AWS_SECRET_ACCESS_KEY: ***
+configure	Run hashicorp/setup-terraform@v3	2026-12-03T18:23:39.9328698Z   AWS_SESSION_TOKEN: ***
+configure	Run hashicorp/setup-terraform@v3	2026-12-03T18:23:39.9328930Z ##[endgroup]
+configure	Run hashicorp/setup-terraform@v3	2026-12-03T18:23:40.0779598Z (node:2564) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+configure	Run hashicorp/setup-terraform@v3	2026-12-03T18:23:40.0780976Z (Use `node --trace-deprecation ...` to show where the warning was created)
+configure	Run hashicorp/setup-terraform@v3	2026-12-03T18:23:40.4800372Z [command]/usr/bin/unzip -o -q /home/runner/work/_temp/5b32d459-3631-4580-9c7a-f9e96af5a5f5
+configure	terraform init	﻿2026-12-03T18:23:41.0813995Z ##[group]Run terraform init -input=false
+configure	terraform init	2026-12-03T18:23:41.0814394Z ^[[36;1mterraform init -input=false^[[0m
+configure	terraform init	2026-12-03T18:23:41.0848557Z shell: /usr/bin/bash -e {0}
+configure	terraform init	2026-12-03T18:23:41.0848834Z env:
+configure	terraform init	2026-12-03T18:23:41.0849033Z   AWS_REGION: us-east-1
+configure	terraform init	2026-12-03T18:23:41.0849281Z   TF_IN_AUTOMATION: true
+configure	terraform init	2026-12-03T18:23:41.0849518Z   AWS_DEFAULT_REGION: us-east-1
+configure	terraform init	2026-12-03T18:23:41.0850041Z   AWS_ACCESS_KEY_ID: ***
+configure	terraform init	2026-12-03T18:23:41.0850404Z   AWS_SECRET_ACCESS_KEY: ***
+configure	terraform init	2026-12-03T18:23:41.0854181Z   AWS_SESSION_TOKEN: ***
+configure	terraform init	2026-12-03T18:23:41.0854424Z ##[endgroup]
+configure	terraform init	2026-12-03T18:23:41.1552648Z ^[[0m^[[1mInitializing the backend...^[[0m
+configure	terraform init	2026-12-03T18:23:41.5619384Z ^[[0m^[[32m
+configure	terraform init	2026-12-03T18:23:41.5619966Z Successfully configured the backend "s3"! Terraform will automatically
+configure	terraform init	2026-12-03T18:23:41.5620862Z use this backend unless the backend configuration changes.^[[0m
+configure	terraform init	2026-12-03T18:23:41.7492822Z ^[[0m^[[1mInitializing provider plugins...^[[0m
+configure	terraform init	2026-12-03T18:23:41.7493795Z - Reusing previous version of hashicorp/aws from the dependency lock file
+configure	terraform init	2026-12-03T18:23:42.1259588Z - Installing hashicorp/aws v5.100.0...
+configure	terraform init	2026-12-03T18:23:49.4204546Z - Installed hashicorp/aws v5.100.0 (signed by HashiCorp)
+configure	terraform init	2026-12-03T18:23:49.4213834Z
+configure	terraform init	2026-12-03T18:23:49.4214814Z ^[[0m^[[1m^[[32mTerraform has been successfully initialized!^[[0m^[[32m^[[0m
+configure	terraform plan	﻿2026-12-03T18:23:49.4260358Z ##[group]Run terraform plan -input=false
+configure	terraform plan	2026-12-03T18:23:49.4260734Z ^[[36;1mterraform plan -input=false^[[0m
+configure	terraform plan	2026-12-03T18:23:49.4292940Z shell: /usr/bin/bash -e {0}
+configure	terraform plan	2026-12-03T18:23:49.4293433Z env:
+configure	terraform plan	2026-12-03T18:23:49.4293638Z   AWS_REGION: us-east-1
+configure	terraform plan	2026-12-03T18:23:49.4293884Z   TF_IN_AUTOMATION: true
+configure	terraform plan	2026-12-03T18:23:49.4294129Z   AWS_DEFAULT_REGION: us-east-1
+configure	terraform plan	2026-12-03T18:23:49.4294514Z   AWS_ACCESS_KEY_ID: ***
+configure	terraform plan	2026-12-03T18:23:49.4294868Z   AWS_SECRET_ACCESS_KEY: ***
+configure	terraform plan	2026-12-03T18:23:49.4298377Z   AWS_SESSION_TOKEN: ***
+configure	terraform plan	2026-12-03T18:23:49.4298613Z ##[endgroup]
+configure	terraform plan	2026-12-03T18:23:52.7050768Z ^[[0m^[[1mdata.aws_ssm_parameter.al2023: Reading...^[[0m^[[0m
+configure	terraform plan	2026-12-03T18:23:52.7058890Z ^[[0m^[[1maws_security_group.web: Refreshing state... [id=sg-023c042be60757ddb]^[[0m
+configure	terraform plan	2026-12-03T18:23:52.9488126Z ^[[0m^[[1mdata.aws_ssm_parameter.al2023: Read complete after 0s [id=/aws/service/ami-amazon-linux-latest/al2023-ami-kernel-default-x86_64]^[[0m
+configure	terraform plan	2026-12-03T18:23:52.9741213Z ^[[0m^[[1maws_instance.web[0]: Refreshing state... [id=i-03213b71018a8baee]^[[0m
+configure	terraform plan	2026-12-03T18:23:52.9744938Z ^[[0m^[[1maws_instance.web[1]: Refreshing state... [id=i-0950d2e117d6fdc05]^[[0m
+configure	terraform plan	2026-12-03T18:23:54.6815250Z
+configure	terraform plan	2026-12-03T18:23:54.6816400Z ^[[0m^[[1m^[[32mNo changes.^[[0m^[[1m Your infrastructure matches the configuration.^[[0m
+configure	terraform plan	2026-12-03T18:23:54.6816906Z
+configure	terraform plan	2026-12-03T18:23:54.6817277Z ^[[0mTerraform has compared your real infrastructure against your configuration
+configure	terraform plan	2026-12-03T18:23:54.6817873Z and found no differences, so no changes are needed.
+configure	terraform apply	﻿2026-12-03T18:23:54.8364032Z ##[group]Run terraform apply -input=false -auto-approve
+configure	terraform apply	2026-12-03T18:23:54.8364545Z ^[[36;1mterraform apply -input=false -auto-approve^[[0m
+configure	terraform apply	2026-12-03T18:23:54.8396349Z shell: /usr/bin/bash -e {0}
+configure	terraform apply	2026-12-03T18:23:54.8396612Z env:
+configure	terraform apply	2026-12-03T18:23:54.8396811Z   AWS_REGION: us-east-1
+configure	terraform apply	2026-12-03T18:23:54.8397053Z   TF_IN_AUTOMATION: true
+configure	terraform apply	2026-12-03T18:23:54.8397476Z   AWS_DEFAULT_REGION: us-east-1
+configure	terraform apply	2026-12-03T18:23:54.8397880Z   AWS_ACCESS_KEY_ID: ***
+configure	terraform apply	2026-12-03T18:23:54.8398229Z   AWS_SECRET_ACCESS_KEY: ***
+configure	terraform apply	2026-12-03T18:23:54.8401729Z   AWS_SESSION_TOKEN: ***
+configure	terraform apply	2026-12-03T18:23:54.8401981Z ##[endgroup]
+configure	terraform apply	2026-12-03T18:23:58.0958986Z ^[[0m^[[1mdata.aws_ssm_parameter.al2023: Reading...^[[0m^[[0m
+configure	terraform apply	2026-12-03T18:23:58.0972821Z ^[[0m^[[1maws_security_group.web: Refreshing state... [id=sg-023c042be60757ddb]^[[0m
+configure	terraform apply	2026-12-03T18:23:58.2998261Z ^[[0m^[[1mdata.aws_ssm_parameter.al2023: Read complete after 0s [id=/aws/service/ami-amazon-linux-latest/al2023-ami-kernel-default-x86_64]^[[0m
+configure	terraform apply	2026-12-03T18:23:58.3594214Z ^[[0m^[[1maws_instance.web[1]: Refreshing state... [id=i-0950d2e117d6fdc05]^[[0m
+configure	terraform apply	2026-12-03T18:23:58.3596340Z ^[[0m^[[1maws_instance.web[0]: Refreshing state... [id=i-03213b71018a8baee]^[[0m
+configure	terraform apply	2026-12-03T18:23:59.9170294Z
+configure	terraform apply	2026-12-03T18:23:59.9171538Z ^[[0m^[[1m^[[32mNo changes.^[[0m^[[1m Your infrastructure matches the configuration.^[[0m
+configure	terraform apply	2026-12-03T18:23:59.9172073Z
+configure	terraform apply	2026-12-03T18:23:59.9172513Z ^[[0mTerraform has compared your real infrastructure against your configuration
+configure	terraform apply	2026-12-03T18:23:59.9173474Z and found no differences, so no changes are needed.
+configure	terraform apply	2026-12-03T18:24:00.5482360Z ^[[0m^[[1m^[[32m
+configure	terraform apply	2026-12-03T18:24:00.5493389Z Apply complete! Resources: 0 added, 0 changed, 0 destroyed.
+configure	terraform apply	2026-12-03T18:24:00.5494160Z ^[[0m^[[0m^[[1m^[[32m
+configure	terraform apply	2026-12-03T18:24:00.5494517Z Outputs:
+configure	terraform apply	2026-12-03T18:24:00.5494706Z
+configure	terraform apply	2026-12-03T18:24:00.5494953Z ^[[0mfirst_web_public_ip = "98.88.78.82"
+configure	terraform apply	2026-12-03T18:24:00.5495470Z security_group_id = "sg-023c042be60757ddb"
+configure	terraform apply	2026-12-03T18:24:00.5495984Z web_instance_ids = [
+configure	terraform apply	2026-12-03T18:24:00.5496395Z   "i-03213b71018a8baee",
+configure	terraform apply	2026-12-03T18:24:00.5496805Z   "i-0950d2e117d6fdc05",
+configure	terraform apply	2026-12-03T18:24:00.5497166Z ]
+configure	terraform apply	2026-12-03T18:24:00.5497482Z web_public_ips = [
+configure	terraform apply	2026-12-03T18:24:00.5497832Z   "98.88.78.82",
+configure	terraform apply	2026-12-03T18:24:00.5498178Z   "54.172.123.25",
+configure	terraform apply	2026-12-03T18:24:00.5498528Z ]
+configure	Converge the instances with Ansible	﻿2026-12-03T18:24:00.5651514Z ##[group]Run test -n "$ASSIGNMENT2_SSM_BUCKET"
+configure	Converge the instances with Ansible	2026-12-03T18:24:00.5651936Z ^[[36;1mtest -n "$ASSIGNMENT2_SSM_BUCKET"^[[0m
+configure	Converge the instances with Ansible	2026-12-03T18:24:00.5652219Z ^[[36;1monline=0^[[0m
+configure	Converge the instances with Ansible	2026-12-03T18:24:00.5652434Z ^[[36;1mfor i in $(seq 1 30); do^[[0m
+configure	Converge the instances with Ansible	2026-12-03T18:24:00.5652800Z ^[[36;1m  if ansible -i inventory/ role_web -m ansible.builtin.ping; then^[[0m
+configure	Converge the instances with Ansible	2026-12-03T18:24:00.5653425Z ^[[36;1m    online=1^[[0m
+configure	Converge the instances with Ansible	2026-12-03T18:24:00.5653648Z ^[[36;1m    break^[[0m
+configure	Converge the instances with Ansible	2026-12-03T18:24:00.5653849Z ^[[36;1m  fi^[[0m
+configure	Converge the instances with Ansible	2026-12-03T18:24:00.5654125Z ^[[36;1m  echo "waiting for the SSM agent to register ($i/30)"^[[0m
+configure	Converge the instances with Ansible	2026-12-03T18:24:00.5654454Z ^[[36;1m  sleep 10^[[0m
+configure	Converge the instances with Ansible	2026-12-03T18:24:00.5654662Z ^[[36;1mdone^[[0m
+configure	Converge the instances with Ansible	2026-12-03T18:24:00.5654968Z ^[[36;1mtest "$online" -eq 1 || { echo "SSM readiness timeout" >&2; exit 1; }^[[0m
+configure	Converge the instances with Ansible	2026-12-03T18:24:00.5655418Z ^[[36;1mansible-playbook -i inventory/ site.yml -l role_web^[[0m
+configure	Converge the instances with Ansible	2026-12-03T18:24:00.5688620Z shell: /usr/bin/bash -e {0}
+configure	Converge the instances with Ansible	2026-12-03T18:24:00.5688882Z env:
+configure	Converge the instances with Ansible	2026-12-03T18:24:00.5689081Z   AWS_REGION: us-east-1
+configure	Converge the instances with Ansible	2026-12-03T18:24:00.5689375Z   TF_IN_AUTOMATION: true
+configure	Converge the instances with Ansible	2026-12-03T18:24:00.5689632Z   AWS_DEFAULT_REGION: us-east-1
+configure	Converge the instances with Ansible	2026-12-03T18:24:00.5690062Z   AWS_ACCESS_KEY_ID: ***
+configure	Converge the instances with Ansible	2026-12-03T18:24:00.5690404Z   AWS_SECRET_ACCESS_KEY: ***
+configure	Converge the instances with Ansible	2026-12-03T18:24:00.5694129Z   AWS_SESSION_TOKEN: ***
+configure	Converge the instances with Ansible	2026-12-03T18:24:00.5694424Z   ASSIGNMENT2_SSM_BUCKET: acs730-tfstate-622080298024
+configure	Converge the instances with Ansible	2026-12-03T18:24:00.5694733Z ##[endgroup]
+configure	Converge the instances with Ansible	2026-12-03T18:24:06.7286036Z i-03213b71018a8baee | SUCCESS => {
+configure	Converge the instances with Ansible	2026-12-03T18:24:06.7286579Z     "changed": false,
+configure	Converge the instances with Ansible	2026-12-03T18:24:06.7286980Z     "ping": "pong"
+configure	Converge the instances with Ansible	2026-12-03T18:24:06.7287314Z }
+configure	Converge the instances with Ansible	2026-12-03T18:24:06.7287663Z i-0950d2e117d6fdc05 | SUCCESS => {
+configure	Converge the instances with Ansible	2026-12-03T18:24:06.7288102Z     "changed": false,
+configure	Converge the instances with Ansible	2026-12-03T18:24:06.7288458Z     "ping": "pong"
+configure	Converge the instances with Ansible	2026-12-03T18:24:06.7288779Z }
+configure	Converge the instances with Ansible	2026-12-03T18:24:07.6463545Z
+configure	Converge the instances with Ansible	2026-12-03T18:24:07.6464577Z PLAY [Configure Assignment 2 web servers] **************************************
+configure	Converge the instances with Ansible	2026-12-03T18:24:07.6465194Z
+configure	Converge the instances with Ansible	2026-12-03T18:24:07.6465526Z TASK [Gathering Facts] *********************************************************
+configure	Converge the instances with Ansible	2026-12-03T18:24:12.0319008Z ok: [i-0950d2e117d6fdc05]
+configure	Converge the instances with Ansible	2026-12-03T18:24:12.0319767Z ok: [i-03213b71018a8baee]
+configure	Converge the instances with Ansible	2026-12-03T18:24:12.0320428Z
+configure	Converge the instances with Ansible	2026-12-03T18:24:12.0321042Z TASK [webserver : Install the packages the application needs] ******************
+configure	Converge the instances with Ansible	2026-12-03T18:24:16.5027955Z ok: [i-03213b71018a8baee]
+configure	Converge the instances with Ansible	2026-12-03T18:24:16.5028574Z ok: [i-0950d2e117d6fdc05]
+configure	Converge the instances with Ansible	2026-12-03T18:24:16.5028929Z
+configure	Converge the instances with Ansible	2026-12-03T18:24:16.5029427Z TASK [webserver : Create the unprivileged service account] *********************
+configure	Converge the instances with Ansible	2026-12-03T18:24:20.0244151Z ok: [i-03213b71018a8baee]
+configure	Converge the instances with Ansible	2026-12-03T18:24:20.0244690Z ok: [i-0950d2e117d6fdc05]
+configure	Converge the instances with Ansible	2026-12-03T18:24:20.0245082Z
+configure	Converge the instances with Ansible	2026-12-03T18:24:20.0245553Z TASK [webserver : Create the application directory] ****************************
+configure	Converge the instances with Ansible	2026-12-03T18:24:23.4078155Z ok: [i-03213b71018a8baee]
+configure	Converge the instances with Ansible	2026-12-03T18:24:23.4078670Z ok: [i-0950d2e117d6fdc05]
+configure	Converge the instances with Ansible	2026-12-03T18:24:23.4078922Z
+configure	Converge the instances with Ansible	2026-12-03T18:24:23.4079275Z TASK [webserver : Render the landing page from a template] *********************
+configure	Converge the instances with Ansible	2026-12-03T18:24:27.6859421Z ok: [i-0950d2e117d6fdc05]
+configure	Converge the instances with Ansible	2026-12-03T18:24:27.6860190Z ok: [i-03213b71018a8baee]
+configure	Converge the instances with Ansible	2026-12-03T18:24:27.6860772Z
+configure	Converge the instances with Ansible	2026-12-03T18:24:27.6861600Z TASK [webserver : Install the systemd unit from a template] ********************
+configure	Converge the instances with Ansible	2026-12-03T18:24:31.9668129Z ok: [i-03213b71018a8baee]
+configure	Converge the instances with Ansible	2026-12-03T18:24:31.9668640Z ok: [i-0950d2e117d6fdc05]
+configure	Converge the instances with Ansible	2026-12-03T18:24:31.9668899Z
+configure	Converge the instances with Ansible	2026-12-03T18:24:31.9669272Z TASK [webserver : Enable the service and make sure it is running] **************
+configure	Converge the instances with Ansible	2026-12-03T18:24:36.0315563Z ok: [i-0950d2e117d6fdc05]
+configure	Converge the instances with Ansible	2026-12-03T18:24:36.0316113Z ok: [i-03213b71018a8baee]
+configure	Converge the instances with Ansible	2026-12-03T18:24:36.0316369Z
+configure	Converge the instances with Ansible	2026-12-03T18:24:36.0316638Z PLAY RECAP *********************************************************************
+configure	Converge the instances with Ansible	2026-12-03T18:24:36.0317709Z i-03213b71018a8baee        : ok=7    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
+configure	Converge the instances with Ansible	2026-12-03T18:24:36.0318935Z i-0950d2e117d6fdc05        : ok=7    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
+configure	Converge the instances with Ansible	2026-12-03T18:24:36.0320307Z
+configure	Post Configure AWS credentials	﻿2026-12-03T18:24:36.1703639Z Post job cleanup.
+configure	Post Run actions/checkout@v4	﻿2026-12-03T18:24:36.2945692Z Post job cleanup.
+configure	Post Run actions/checkout@v4	2026-12-03T18:24:36.3948489Z [command]/usr/bin/git version
+configure	Post Run actions/checkout@v4	2026-12-03T18:24:36.4007753Z git version 2.56.1
+configure	Post Run actions/checkout@v4	2026-12-03T18:24:36.4052607Z Temporarily overriding HOME='/home/runner/work/_temp/dcb0e379-8e96-4c93-bc89-e79fa190b598' before making global git config changes
+configure	Post Run actions/checkout@v4	2026-12-03T18:24:36.4054512Z Adding repository directory to the temporary git global config as a safe directory
+configure	Post Run actions/checkout@v4	2026-12-03T18:24:36.4059399Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/acs730-coursework/acs730-coursework
+configure	Post Run actions/checkout@v4	2026-12-03T18:24:36.4111492Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+configure	Post Run actions/checkout@v4	2026-12-03T18:24:36.4155656Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+configure	Post Run actions/checkout@v4	2026-12-03T18:24:36.4483672Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+configure	Post Run actions/checkout@v4	2026-12-03T18:24:36.4515588Z http.https://github.com/.extraheader
+configure	Post Run actions/checkout@v4	2026-12-03T18:24:36.4528205Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+configure	Post Run actions/checkout@v4	2026-12-03T18:24:36.4571047Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+configure	Post Run actions/checkout@v4	2026-12-03T18:24:36.4945520Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+configure	Post Run actions/checkout@v4	2026-12-03T18:24:36.4990987Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+configure	Complete job	﻿2026-12-03T18:24:36.5446284Z Cleaning up orphan processes
+configure	Complete job	2026-12-03T18:24:36.5838073Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, aws-actions/configure-aws-credentials@v4, hashicorp/setup-terraform@v3. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

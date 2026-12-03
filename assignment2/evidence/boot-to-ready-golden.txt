@@ -1,0 +1,7 @@
+Method: Golden AMI
+Start: EC2 LaunchTime
+End: First successful HTTP 200 response
+Launch time: 2026-12-03T18:30:42+00:00
+Golden AMI: 23 seconds
+Ready time: 2026-12-03T18:31:05Z
+HTTP status: 200
