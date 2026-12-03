@@ -1,0 +1,6 @@
+Method: Terraform + Ansible
+Start: EC2 LaunchTime
+End: First successful HTTP 200 response
+Launch time: 2026-12-03T18:27:33+00:00
+Terraform + Ansible: 129 seconds
+Ready time: 2026-12-03T18:29:42Z

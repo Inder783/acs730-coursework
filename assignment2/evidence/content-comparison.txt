@@ -1,0 +1,2 @@
+Comparing Terraform + Ansible and Golden AMI landing pages
+PASS: Both landing pages are identical.
