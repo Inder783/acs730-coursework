@@ -36,7 +36,7 @@ data "aws_ssm_parameter" "al2023" {
 
 resource "aws_security_group" "web" {
   name        = "acs730-assignment2-sg"
-  description = "ACS730 Assignment 2 HTTP only, SSM outbound"
+  description = "ACS730 Lab 6 HTTP only, SSM outbound"
 
   ingress {
     from_port   = 80

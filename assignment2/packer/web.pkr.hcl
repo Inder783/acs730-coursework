@@ -67,6 +67,7 @@ build {
     use_proxy        = true
     ansible_env_vars = ["ANSIBLE_HOST_KEY_CHECKING=False"]
     extra_arguments = [
+      "--scp-extra-args=-O",
       "--extra-vars", "ansible_connection=ssh"
     ]
   }
