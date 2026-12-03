@@ -1,0 +1,8 @@
+@all:
+  |--@ungrouped:
+  |--@aws_ec2:
+  |  |--i-03213b71018a8baee
+  |  |--i-0950d2e117d6fdc05
+  |--@role_web:
+  |  |--i-03213b71018a8baee
+  |  |--i-0950d2e117d6fdc05
