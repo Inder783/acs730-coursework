@@ -1,0 +1,28 @@
+i-03213b71018a8baee | CHANGED | rc=0 >>
+<!doctype html>
+<html>
+<head>
+  <title>ACS730 Assignment 2</title>
+</head>
+<body>
+  <h1>ACS730 Assignment 2</h1>
+  <p>Automated Web Server Deployment</p>
+  <p>Served by: acs730web</p>
+  <p>Port: 80</p>
+  <p>Build: assignment2</p>
+</body>
+</html>
+i-0950d2e117d6fdc05 | CHANGED | rc=0 >>
+<!doctype html>
+<html>
+<head>
+  <title>ACS730 Assignment 2</title>
+</head>
+<body>
+  <h1>ACS730 Assignment 2</h1>
+  <p>Automated Web Server Deployment</p>
+  <p>Served by: acs730web</p>
+  <p>Port: 80</p>
+  <p>Build: assignment2</p>
+</body>
+</html>

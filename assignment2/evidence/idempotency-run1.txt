@@ -1,0 +1,39 @@
+
+PLAY [Configure Assignment 2 web servers] **************************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [i-0950d2e117d6fdc05]
+ok: [i-03213b71018a8baee]
+
+TASK [webserver : Install the packages the application needs] ******************
+ok: [i-0950d2e117d6fdc05]
+ok: [i-03213b71018a8baee]
+
+TASK [webserver : Create the unprivileged service account] *********************
+changed: [i-0950d2e117d6fdc05]
+changed: [i-03213b71018a8baee]
+
+TASK [webserver : Create the application directory] ****************************
+changed: [i-0950d2e117d6fdc05]
+changed: [i-03213b71018a8baee]
+
+TASK [webserver : Render the landing page from a template] *********************
+changed: [i-0950d2e117d6fdc05]
+changed: [i-03213b71018a8baee]
+
+TASK [webserver : Install the systemd unit from a template] ********************
+changed: [i-03213b71018a8baee]
+changed: [i-0950d2e117d6fdc05]
+
+TASK [webserver : Enable the service and make sure it is running] **************
+changed: [i-0950d2e117d6fdc05]
+changed: [i-03213b71018a8baee]
+
+RUNNING HANDLER [webserver : Restart acs730-web] *******************************
+changed: [i-03213b71018a8baee]
+changed: [i-0950d2e117d6fdc05]
+
+PLAY RECAP *********************************************************************
+i-03213b71018a8baee        : ok=8    changed=6    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+i-0950d2e117d6fdc05        : ok=8    changed=6    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+
