@@ -1,0 +1,383 @@
+deployment.apps/acs730-lab4 patched
+NAME                          READY   STATUS    RESTARTS   AGE
+acs730-lab4-667b6d66f-2dlq6   1/1     Running   0          2m27s
+acs730-lab4-667b6d66f-xbgrx   1/1     Running   0          2m22s
+Name:             acs730-lab4-667b6d66f-2dlq6
+Namespace:        lab7
+Priority:         0
+Service Account:  default
+Node:             acs730-control-plane/172.18.0.2
+Start Time:       Fri, 11 Dec 2026 20:27:15 +0000
+Labels:           app=acs730-lab4
+                  pod-template-hash=667b6d66f
+Annotations:      kubectl.kubernetes.io/restartedAt: 2026-12-11T20:27:15Z
+Status:           Running
+IP:               10.244.0.15
+IPs:
+  IP:           10.244.0.15
+Controlled By:  ReplicaSet/acs730-lab4-667b6d66f
+Containers:
+  app:
+    Container ID:   containerd://6bd6de0aee940ae6393621535988ef41dd1c4efc09373148e83d742005dd0cd3
+    Image:          acs730-lab4:v1
+    Image ID:       docker.io/library/import-2026-12-11@sha256:408cf6036bcb5bd3278ce54b97a5d1f74a008e3f7d39ef8db1babeed99b7549e
+    Port:           8000/TCP
+    Host Port:      0/TCP
+    State:          Running
+      Started:      Fri, 11 Dec 2026 20:27:16 +0000
+    Ready:          True
+    Restart Count:  0
+    Limits:
+      cpu:     500m
+      memory:  256Mi
+    Requests:
+      cpu:      50m
+      memory:   64Mi
+    Liveness:   http-get http://:8000/healthz delay=10s timeout=1s period=10s #success=1 #failure=3
+    Readiness:  http-get http://:8000/healthz delay=2s timeout=1s period=5s #success=1 #failure=3
+    Environment Variables from:
+      acs730-lab4-config  ConfigMap  Optional: false
+    Environment:
+      APP_VERSION:  v1
+      APP_TOKEN:    <set to the key 'APP_TOKEN' in secret 'acs730-lab4-secret'>  Optional: false
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-nph28 (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       True 
+  ContainersReady             True 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-nph28:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    ConfigMapOptional:       <nil>
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type    Reason     Age    From               Message
+  ----    ------     ----   ----               -------
+  Normal  Scheduled  2m27s  default-scheduler  Successfully assigned lab7/acs730-lab4-667b6d66f-2dlq6 to acs730-control-plane
+  Normal  Pulled     2m26s  kubelet            Container image "acs730-lab4:v1" already present on machine
+  Normal  Created    2m26s  kubelet            Created container app
+  Normal  Started    2m26s  kubelet            Started container app
+
+
+Name:             acs730-lab4-667b6d66f-xbgrx
+Namespace:        lab7
+Priority:         0
+Service Account:  default
+Node:             acs730-control-plane/172.18.0.2
+Start Time:       Fri, 11 Dec 2026 20:27:20 +0000
+Labels:           app=acs730-lab4
+                  pod-template-hash=667b6d66f
+Annotations:      kubectl.kubernetes.io/restartedAt: 2026-12-11T20:27:15Z
+Status:           Running
+IP:               10.244.0.16
+IPs:
+  IP:           10.244.0.16
+Controlled By:  ReplicaSet/acs730-lab4-667b6d66f
+Containers:
+  app:
+    Container ID:   containerd://cdd5b53c36b7c8c4815a0a59017e7d4d0e0b9a4d0dfec4b5a7e41119eb494b3f
+    Image:          acs730-lab4:v1
+    Image ID:       docker.io/library/import-2026-12-11@sha256:408cf6036bcb5bd3278ce54b97a5d1f74a008e3f7d39ef8db1babeed99b7549e
+    Port:           8000/TCP
+    Host Port:      0/TCP
+    State:          Running
+      Started:      Fri, 11 Dec 2026 20:27:21 +0000
+    Ready:          True
+    Restart Count:  0
+    Limits:
+      cpu:     500m
+      memory:  256Mi
+    Requests:
+      cpu:      50m
+      memory:   64Mi
+    Liveness:   http-get http://:8000/healthz delay=10s timeout=1s period=10s #success=1 #failure=3
+    Readiness:  http-get http://:8000/healthz delay=2s timeout=1s period=5s #success=1 #failure=3
+    Environment Variables from:
+      acs730-lab4-config  ConfigMap  Optional: false
+    Environment:
+      APP_VERSION:  v1
+      APP_TOKEN:    <set to the key 'APP_TOKEN' in secret 'acs730-lab4-secret'>  Optional: false
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-ntxx5 (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       True 
+  ContainersReady             True 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-ntxx5:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    ConfigMapOptional:       <nil>
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type    Reason     Age    From               Message
+  ----    ------     ----   ----               -------
+  Normal  Scheduled  2m22s  default-scheduler  Successfully assigned lab7/acs730-lab4-667b6d66f-xbgrx to acs730-control-plane
+  Normal  Pulled     2m21s  kubelet            Container image "acs730-lab4:v1" already present on machine
+  Normal  Created    2m21s  kubelet            Created container app
+  Normal  Started    2m21s  kubelet            Started container app
+[2026-12-11 20:27:17 +0000] [1] [INFO] Starting gunicorn 22.0.0
+[2026-12-11 20:27:17 +0000] [1] [INFO] Listening at: http://0.0.0.0:8000 (1)
+[2026-12-11 20:27:17 +0000] [1] [INFO] Using worker: sync
+[2026-12-11 20:27:17 +0000] [13] [INFO] Booting worker with pid: 13
+[2026-12-11 20:27:17 +0000] [14] [INFO] Booting worker with pid: 14
+[2026-12-11 20:27:23 +0000] [1] [INFO] Starting gunicorn 22.0.0
+[2026-12-11 20:27:23 +0000] [1] [INFO] Listening at: http://0.0.0.0:8000 (1)
+[2026-12-11 20:27:23 +0000] [1] [INFO] Using worker: sync
+[2026-12-11 20:27:23 +0000] [13] [INFO] Booting worker with pid: 13
+[2026-12-11 20:27:23 +0000] [14] [INFO] Booting worker with pid: 14
+Waiting for deployment spec update to be observed...
+Waiting for deployment spec update to be observed...
+Waiting for deployment "acs730-lab4" rollout to finish: 0 out of 2 new replicas have been updated...
+Waiting for deployment "acs730-lab4" rollout to finish: 1 out of 2 new replicas have been updated...
+error: timed out waiting for the condition
+Expected: rollout failed to complete.
+deployment.apps/acs730-lab4 configured
+Waiting for deployment "acs730-lab4" rollout to finish: 1 old replicas are pending termination...
+deployment "acs730-lab4" successfully rolled out
+deployment.apps/acs730-lab4 patched
+Waiting for deployment "acs730-lab4" rollout to finish: 0 out of 2 new replicas have been updated...
+Waiting for deployment "acs730-lab4" rollout to finish: 1 out of 2 new replicas have been updated...
+error: timed out waiting for the condition
+Expected rollout timeout
+NAME                          READY   STATUS    RESTARTS   AGE
+acs730-lab4-667b6d66f-2dlq6   1/1     Running   0          5m24s
+acs730-lab4-667b6d66f-xbgrx   1/1     Running   0          5m19s
+acs730-lab4-cdb7f79b8-bc5f5   0/1     Running   0          46s
+Name:             acs730-lab4-667b6d66f-2dlq6
+Namespace:        lab7
+Priority:         0
+Service Account:  default
+Node:             acs730-control-plane/172.18.0.2
+Start Time:       Fri, 11 Dec 2026 20:27:15 +0000
+Labels:           app=acs730-lab4
+                  pod-template-hash=667b6d66f
+Annotations:      kubectl.kubernetes.io/restartedAt: 2026-12-11T20:27:15Z
+Status:           Running
+IP:               10.244.0.15
+IPs:
+  IP:           10.244.0.15
+Controlled By:  ReplicaSet/acs730-lab4-667b6d66f
+Containers:
+  app:
+    Container ID:   containerd://6bd6de0aee940ae6393621535988ef41dd1c4efc09373148e83d742005dd0cd3
+    Image:          acs730-lab4:v1
+    Image ID:       docker.io/library/import-2026-12-11@sha256:408cf6036bcb5bd3278ce54b97a5d1f74a008e3f7d39ef8db1babeed99b7549e
+    Port:           8000/TCP
+    Host Port:      0/TCP
+    State:          Running
+      Started:      Fri, 11 Dec 2026 20:27:16 +0000
+    Ready:          True
+    Restart Count:  0
+    Limits:
+      cpu:     500m
+      memory:  256Mi
+    Requests:
+      cpu:      50m
+      memory:   64Mi
+    Liveness:   http-get http://:8000/healthz delay=10s timeout=1s period=10s #success=1 #failure=3
+    Readiness:  http-get http://:8000/healthz delay=2s timeout=1s period=5s #success=1 #failure=3
+    Environment Variables from:
+      acs730-lab4-config  ConfigMap  Optional: false
+    Environment:
+      APP_VERSION:  v1
+      APP_TOKEN:    <set to the key 'APP_TOKEN' in secret 'acs730-lab4-secret'>  Optional: false
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-nph28 (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       True 
+  ContainersReady             True 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-nph28:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    ConfigMapOptional:       <nil>
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type    Reason     Age    From               Message
+  ----    ------     ----   ----               -------
+  Normal  Scheduled  5m24s  default-scheduler  Successfully assigned lab7/acs730-lab4-667b6d66f-2dlq6 to acs730-control-plane
+  Normal  Pulled     5m23s  kubelet            Container image "acs730-lab4:v1" already present on machine
+  Normal  Created    5m23s  kubelet            Created container app
+  Normal  Started    5m23s  kubelet            Started container app
+
+
+Name:             acs730-lab4-667b6d66f-xbgrx
+Namespace:        lab7
+Priority:         0
+Service Account:  default
+Node:             acs730-control-plane/172.18.0.2
+Start Time:       Fri, 11 Dec 2026 20:27:20 +0000
+Labels:           app=acs730-lab4
+                  pod-template-hash=667b6d66f
+Annotations:      kubectl.kubernetes.io/restartedAt: 2026-12-11T20:27:15Z
+Status:           Running
+IP:               10.244.0.16
+IPs:
+  IP:           10.244.0.16
+Controlled By:  ReplicaSet/acs730-lab4-667b6d66f
+Containers:
+  app:
+    Container ID:   containerd://cdd5b53c36b7c8c4815a0a59017e7d4d0e0b9a4d0dfec4b5a7e41119eb494b3f
+    Image:          acs730-lab4:v1
+    Image ID:       docker.io/library/import-2026-12-11@sha256:408cf6036bcb5bd3278ce54b97a5d1f74a008e3f7d39ef8db1babeed99b7549e
+    Port:           8000/TCP
+    Host Port:      0/TCP
+    State:          Running
+      Started:      Fri, 11 Dec 2026 20:27:21 +0000
+    Ready:          True
+    Restart Count:  0
+    Limits:
+      cpu:     500m
+      memory:  256Mi
+    Requests:
+      cpu:      50m
+      memory:   64Mi
+    Liveness:   http-get http://:8000/healthz delay=10s timeout=1s period=10s #success=1 #failure=3
+    Readiness:  http-get http://:8000/healthz delay=2s timeout=1s period=5s #success=1 #failure=3
+    Environment Variables from:
+      acs730-lab4-config  ConfigMap  Optional: false
+    Environment:
+      APP_VERSION:  v1
+      APP_TOKEN:    <set to the key 'APP_TOKEN' in secret 'acs730-lab4-secret'>  Optional: false
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-ntxx5 (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       True 
+  ContainersReady             True 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-ntxx5:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    ConfigMapOptional:       <nil>
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type    Reason     Age    From               Message
+  ----    ------     ----   ----               -------
+  Normal  Scheduled  5m19s  default-scheduler  Successfully assigned lab7/acs730-lab4-667b6d66f-xbgrx to acs730-control-plane
+  Normal  Pulled     5m18s  kubelet            Container image "acs730-lab4:v1" already present on machine
+  Normal  Created    5m18s  kubelet            Created container app
+  Normal  Started    5m18s  kubelet            Started container app
+
+
+Name:             acs730-lab4-cdb7f79b8-bc5f5
+Namespace:        lab7
+Priority:         0
+Service Account:  default
+Node:             acs730-control-plane/172.18.0.2
+Start Time:       Fri, 11 Dec 2026 20:31:53 +0000
+Labels:           app=acs730-lab4
+                  pod-template-hash=cdb7f79b8
+Annotations:      kubectl.kubernetes.io/restartedAt: 2026-12-11T20:27:15Z
+Status:           Running
+IP:               10.244.0.18
+IPs:
+  IP:           10.244.0.18
+Controlled By:  ReplicaSet/acs730-lab4-cdb7f79b8
+Containers:
+  app:
+    Container ID:   containerd://561e7253cd10c65e1589c79515de32a04b966dbfc6756c97b8b539dc31bc730d
+    Image:          acs730-lab4:v1
+    Image ID:       docker.io/library/import-2026-12-11@sha256:408cf6036bcb5bd3278ce54b97a5d1f74a008e3f7d39ef8db1babeed99b7549e
+    Port:           8000/TCP
+    Host Port:      0/TCP
+    State:          Running
+      Started:      Fri, 11 Dec 2026 20:31:54 +0000
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     500m
+      memory:  256Mi
+    Requests:
+      cpu:      50m
+      memory:   64Mi
+    Liveness:   http-get http://:8000/healthz delay=10s timeout=1s period=10s #success=1 #failure=3
+    Readiness:  http-get http://:8000/does-not-exist delay=2s timeout=1s period=5s #success=1 #failure=3
+    Environment Variables from:
+      acs730-lab4-config  ConfigMap  Optional: false
+    Environment:
+      APP_VERSION:  v1
+      APP_TOKEN:    <set to the key 'APP_TOKEN' in secret 'acs730-lab4-secret'>  Optional: false
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-hflr8 (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-hflr8:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    ConfigMapOptional:       <nil>
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age               From               Message
+  ----     ------     ----              ----               -------
+  Normal   Scheduled  46s               default-scheduler  Successfully assigned lab7/acs730-lab4-cdb7f79b8-bc5f5 to acs730-control-plane
+  Normal   Pulled     45s               kubelet            Container image "acs730-lab4:v1" already present on machine
+  Normal   Created    45s               kubelet            Created container app
+  Normal   Started    45s               kubelet            Started container app
+  Warning  Unhealthy  43s               kubelet            Readiness probe failed: Get "http://10.244.0.18:8000/does-not-exist": dial tcp 10.244.0.18:8000: connect: connection refused
+  Warning  Unhealthy  5s (x8 over 40s)  kubelet            Readiness probe failed: HTTP probe failed with statuscode: 404
+[2026-12-11 20:27:23 +0000] [1] [INFO] Starting gunicorn 22.0.0
+[2026-12-11 20:27:23 +0000] [1] [INFO] Listening at: http://0.0.0.0:8000 (1)
+[2026-12-11 20:27:23 +0000] [1] [INFO] Using worker: sync
+[2026-12-11 20:27:23 +0000] [13] [INFO] Booting worker with pid: 13
+[2026-12-11 20:27:23 +0000] [14] [INFO] Booting worker with pid: 14
+[2026-12-11 20:31:56 +0000] [1] [INFO] Starting gunicorn 22.0.0
+[2026-12-11 20:31:56 +0000] [1] [INFO] Listening at: http://0.0.0.0:8000 (1)
+[2026-12-11 20:31:56 +0000] [1] [INFO] Using worker: sync
+[2026-12-11 20:31:56 +0000] [13] [INFO] Booting worker with pid: 13
+[2026-12-11 20:31:56 +0000] [14] [INFO] Booting worker with pid: 14
+[2026-12-11 20:27:17 +0000] [1] [INFO] Starting gunicorn 22.0.0
+[2026-12-11 20:27:17 +0000] [1] [INFO] Listening at: http://0.0.0.0:8000 (1)
+[2026-12-11 20:27:17 +0000] [1] [INFO] Using worker: sync
+[2026-12-11 20:27:17 +0000] [13] [INFO] Booting worker with pid: 13
+[2026-12-11 20:27:17 +0000] [14] [INFO] Booting worker with pid: 14
+deployment.apps/acs730-lab4 configured
+Waiting for deployment "acs730-lab4" rollout to finish: 1 old replicas are pending termination...
+deployment "acs730-lab4" successfully rolled out

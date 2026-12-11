@@ -1,0 +1,19 @@
+=== ORIGINAL PODS ===
+NAME                           READY   STATUS    RESTARTS   AGE
+acs730-lab4-567567b696-cddlz   1/1     Running   0          2m34s
+acs730-lab4-567567b696-cm97r   1/1     Running   0          6s
+acs730-lab4-567567b696-qhmzt   1/1     Running   0          6s
+acs730-lab4-567567b696-vj95t   1/1     Running   0          2m34s
+pod "acs730-lab4-567567b696-cddlz" deleted
+pod "acs730-lab4-567567b696-cm97r" deleted
+pod "acs730-lab4-567567b696-qhmzt" deleted
+pod "acs730-lab4-567567b696-vj95t" deleted
+deployment "acs730-lab4" successfully rolled out
+=== REPLACEMENT PODS ===
+NAME                           READY   STATUS    RESTARTS   AGE
+acs730-lab4-567567b696-5hf6l   1/1     Running   0          15s
+acs730-lab4-567567b696-hqjtm   1/1     Running   0          15s
+acs730-lab4-567567b696-rxhvd   1/1     Running   0          15s
+acs730-lab4-567567b696-tggts   1/1     Running   0          15s
+deployment.apps/acs730-lab4 scaled
+deployment "acs730-lab4" successfully rolled out
