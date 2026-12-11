@@ -1,0 +1,38 @@
+=== REVISION HISTORY BEFORE ROLLBACK ===
+deployment.apps/acs730-lab4 
+REVISION  CHANGE-CAUSE
+1         <none>
+2         <none>
+6         <none>
+7         <none>
+8         <none>
+9         <none>
+10        <none>
+
+=== RESTORE HEALTHY REVISION 8 ===
+deployment.apps/acs730-lab4 rolled back
+Waiting for deployment "acs730-lab4" rollout to finish: 1 old replicas are pending termination...
+deployment "acs730-lab4" successfully rolled out
+=== AFTER UNDO ===
+NAME          READY   UP-TO-DATE   AVAILABLE   AGE
+acs730-lab4   2/2     2            2           24m
+NAME                           READY   STATUS        RESTARTS   AGE
+acs730-lab4-56f4586ff7-ccvs5   1/1     Running       0          10m
+acs730-lab4-56f4586ff7-rl2l4   1/1     Running       0          10m
+acs730-lab4-587f666b48-sv7qw   0/1     Terminating   0          4m43s
+=== RESTORED READINESS PROBE ===
+/healthz
+=== APPLICATION HEALTH ===
+{"status":"ok","version":"v1"}
+
+=== REVISION HISTORY AFTER ROLLBACK ===
+deployment.apps/acs730-lab4 
+REVISION  CHANGE-CAUSE
+1         <none>
+2         <none>
+6         <none>
+7         <none>
+9         <none>
+10        <none>
+11        <none>
+
