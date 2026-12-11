@@ -1,0 +1,1 @@
+15:# tfsec:ignore:aws-s3-enable-versioning

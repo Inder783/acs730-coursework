@@ -1,0 +1,8 @@
+build	pass	14s	https://github.com/Inder783/acs730-coursework/actions/runs/48878095178/job/150312188129
+build / build	pass	21s	https://github.com/Inder783/acs730-coursework/actions/runs/48878095224/job/150312291884
+lint	pass	8s	https://github.com/Inder783/acs730-coursework/actions/runs/48878095178/job/150312077210
+smoke	pass	14s	https://github.com/Inder783/acs730-coursework/actions/runs/48878095224/job/150312531773
+summary	pass	4s	https://github.com/Inder783/acs730-coursework/actions/runs/48878095224/job/150312695354
+test (3.11)	pass	17s	https://github.com/Inder783/acs730-coursework/actions/runs/48878095224/job/150312079314
+test (3.12)	pass	7s	https://github.com/Inder783/acs730-coursework/actions/runs/48878095224/job/150312078693
+tfsec	pass	5s	https://github.com/Inder783/acs730-coursework/actions/runs/48878095168/job/150312077480
