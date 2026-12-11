@@ -1,0 +1,168 @@
+Prediction: EXTERNAL-IP remains pending because kind has no cloud load balancer controller.
+service/acs730-lab4 patched
+Fri Dec 11 20:27:24 UTC 2026
+NAME          TYPE           CLUSTER-IP    EXTERNAL-IP   PORT(S)          AGE
+acs730-lab4   LoadBalancer   10.96.89.72   <pending>     8000:30080/TCP   2m25s
+Fri Dec 11 20:27:35 UTC 2026
+NAME          TYPE           CLUSTER-IP    EXTERNAL-IP   PORT(S)          AGE
+acs730-lab4   LoadBalancer   10.96.89.72   <pending>     8000:30080/TCP   2m35s
+Fri Dec 11 20:27:45 UTC 2026
+NAME          TYPE           CLUSTER-IP    EXTERNAL-IP   PORT(S)          AGE
+acs730-lab4   LoadBalancer   10.96.89.72   <pending>     8000:30080/TCP   2m45s
+Fri Dec 11 20:27:55 UTC 2026
+NAME          TYPE           CLUSTER-IP    EXTERNAL-IP   PORT(S)          AGE
+acs730-lab4   LoadBalancer   10.96.89.72   <pending>     8000:30080/TCP   2m55s
+Fri Dec 11 20:28:05 UTC 2026
+NAME          TYPE           CLUSTER-IP    EXTERNAL-IP   PORT(S)          AGE
+acs730-lab4   LoadBalancer   10.96.89.72   <pending>     8000:30080/TCP   3m5s
+Fri Dec 11 20:28:15 UTC 2026
+NAME          TYPE           CLUSTER-IP    EXTERNAL-IP   PORT(S)          AGE
+acs730-lab4   LoadBalancer   10.96.89.72   <pending>     8000:30080/TCP   3m15s
+Fri Dec 11 20:28:25 UTC 2026
+NAME          TYPE           CLUSTER-IP    EXTERNAL-IP   PORT(S)          AGE
+acs730-lab4   LoadBalancer   10.96.89.72   <pending>     8000:30080/TCP   3m25s
+Fri Dec 11 20:28:35 UTC 2026
+NAME          TYPE           CLUSTER-IP    EXTERNAL-IP   PORT(S)          AGE
+acs730-lab4   LoadBalancer   10.96.89.72   <pending>     8000:30080/TCP   3m35s
+Fri Dec 11 20:28:45 UTC 2026
+NAME          TYPE           CLUSTER-IP    EXTERNAL-IP   PORT(S)          AGE
+acs730-lab4   LoadBalancer   10.96.89.72   <pending>     8000:30080/TCP   3m45s
+Fri Dec 11 20:28:55 UTC 2026
+NAME          TYPE           CLUSTER-IP    EXTERNAL-IP   PORT(S)          AGE
+acs730-lab4   LoadBalancer   10.96.89.72   <pending>     8000:30080/TCP   3m56s
+Fri Dec 11 20:29:06 UTC 2026
+NAME          TYPE           CLUSTER-IP    EXTERNAL-IP   PORT(S)          AGE
+acs730-lab4   LoadBalancer   10.96.89.72   <pending>     8000:30080/TCP   4m6s
+Fri Dec 11 20:29:16 UTC 2026
+NAME          TYPE           CLUSTER-IP    EXTERNAL-IP   PORT(S)          AGE
+acs730-lab4   LoadBalancer   10.96.89.72   <pending>     8000:30080/TCP   4m16s
+Name:                     acs730-lab4
+Namespace:                lab7
+Labels:                   app=acs730-lab4
+Annotations:              <none>
+Selector:                 app=acs730-lab4
+Type:                     LoadBalancer
+IP Family Policy:         SingleStack
+IP Families:              IPv4
+IP:                       10.96.89.72
+IPs:                      10.96.89.72
+Port:                     http  8000/TCP
+TargetPort:               8000/TCP
+NodePort:                 http  30080/TCP
+Endpoints:                10.244.0.15:8000,10.244.0.16:8000
+Session Affinity:         None
+External Traffic Policy:  Cluster
+Internal Traffic Policy:  Cluster
+Events:                   <none>
+LAST SEEN   TYPE      REASON              OBJECT                              MESSAGE
+2m38s       Normal    Scheduled           pod/acs730-lab4-567567b696-5hf6l    Successfully assigned lab7/acs730-lab4-567567b696-5hf6l to acs730-control-plane
+2m37s       Normal    Pulled              pod/acs730-lab4-567567b696-5hf6l    Container image "acs730-lab4:v1" already present on machine
+2m37s       Normal    Created             pod/acs730-lab4-567567b696-5hf6l    Created container app
+2m36s       Normal    Started             pod/acs730-lab4-567567b696-5hf6l    Started container app
+2m34s       Warning   Unhealthy           pod/acs730-lab4-567567b696-5hf6l    Readiness probe failed: Get "http://10.244.0.11:8000/healthz": dial tcp 10.244.0.11:8000: connect: connection refused
+2m32s       Warning   Unhealthy           pod/acs730-lab4-567567b696-5hf6l    Readiness probe failed: Get "http://10.244.0.11:8000/healthz": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2m12s       Normal    Killing             pod/acs730-lab4-567567b696-5hf6l    Stopping container app
+5m12s       Normal    Scheduled           pod/acs730-lab4-567567b696-cddlz    Successfully assigned lab7/acs730-lab4-567567b696-cddlz to acs730-control-plane
+5m          Normal    Pulling             pod/acs730-lab4-567567b696-cddlz    Pulling image "acs730-lab4:v1"
+5m          Warning   Failed              pod/acs730-lab4-567567b696-cddlz    Failed to pull image "acs730-lab4:v1": failed to pull and unpack image "docker.io/library/acs730-lab4:v1": failed to resolve reference "docker.io/library/acs730-lab4:v1": pull access denied, repository does not exist or may require authorization: server message: insufficient_scope: authorization failed
+5m          Warning   Failed              pod/acs730-lab4-567567b696-cddlz    Error: ErrImagePull
+4m48s       Normal    BackOff             pod/acs730-lab4-567567b696-cddlz    Back-off pulling image "acs730-lab4:v1"
+4m48s       Warning   Failed              pod/acs730-lab4-567567b696-cddlz    Error: ImagePullBackOff
+4m36s       Normal    Pulled              pod/acs730-lab4-567567b696-cddlz    Container image "acs730-lab4:v1" already present on machine
+4m34s       Normal    Created             pod/acs730-lab4-567567b696-cddlz    Created container app
+4m34s       Normal    Started             pod/acs730-lab4-567567b696-cddlz    Started container app
+2m38s       Normal    Killing             pod/acs730-lab4-567567b696-cddlz    Stopping container app
+2m37s       Warning   Unhealthy           pod/acs730-lab4-567567b696-cddlz    Readiness probe failed: Get "http://10.244.0.6:8000/healthz": dial tcp 10.244.0.6:8000: connect: connection refused
+2m44s       Normal    Scheduled           pod/acs730-lab4-567567b696-cm97r    Successfully assigned lab7/acs730-lab4-567567b696-cm97r to acs730-control-plane
+2m44s       Normal    Pulled              pod/acs730-lab4-567567b696-cm97r    Container image "acs730-lab4:v1" already present on machine
+2m44s       Normal    Created             pod/acs730-lab4-567567b696-cm97r    Created container app
+2m43s       Normal    Started             pod/acs730-lab4-567567b696-cm97r    Started container app
+2m38s       Normal    Killing             pod/acs730-lab4-567567b696-cm97r    Stopping container app
+2m38s       Normal    Scheduled           pod/acs730-lab4-567567b696-hqjtm    Successfully assigned lab7/acs730-lab4-567567b696-hqjtm to acs730-control-plane
+2m37s       Normal    Pulled              pod/acs730-lab4-567567b696-hqjtm    Container image "acs730-lab4:v1" already present on machine
+2m37s       Normal    Created             pod/acs730-lab4-567567b696-hqjtm    Created container app
+2m36s       Normal    Started             pod/acs730-lab4-567567b696-hqjtm    Started container app
+2m33s       Warning   Unhealthy           pod/acs730-lab4-567567b696-hqjtm    Readiness probe failed: Get "http://10.244.0.12:8000/healthz": dial tcp 10.244.0.12:8000: connect: connection refused
+2m16s       Normal    Killing             pod/acs730-lab4-567567b696-hqjtm    Stopping container app
+2m44s       Normal    Scheduled           pod/acs730-lab4-567567b696-qhmzt    Successfully assigned lab7/acs730-lab4-567567b696-qhmzt to acs730-control-plane
+2m44s       Normal    Pulled              pod/acs730-lab4-567567b696-qhmzt    Container image "acs730-lab4:v1" already present on machine
+2m44s       Normal    Created             pod/acs730-lab4-567567b696-qhmzt    Created container app
+2m43s       Normal    Started             pod/acs730-lab4-567567b696-qhmzt    Started container app
+2m42s       Warning   Unhealthy           pod/acs730-lab4-567567b696-qhmzt    Readiness probe failed: Get "http://10.244.0.7:8000/healthz": dial tcp 10.244.0.7:8000: connect: connection refused
+2m38s       Normal    Killing             pod/acs730-lab4-567567b696-qhmzt    Stopping container app
+2m38s       Normal    Scheduled           pod/acs730-lab4-567567b696-rxhvd    Successfully assigned lab7/acs730-lab4-567567b696-rxhvd to acs730-control-plane
+2m37s       Normal    Pulled              pod/acs730-lab4-567567b696-rxhvd    Container image "acs730-lab4:v1" already present on machine
+2m37s       Normal    Created             pod/acs730-lab4-567567b696-rxhvd    Created container app
+2m36s       Normal    Started             pod/acs730-lab4-567567b696-rxhvd    Started container app
+2m33s       Warning   Unhealthy           pod/acs730-lab4-567567b696-rxhvd    Readiness probe failed: Get "http://10.244.0.9:8000/healthz": dial tcp 10.244.0.9:8000: connect: connection refused
+2m32s       Warning   Unhealthy           pod/acs730-lab4-567567b696-rxhvd    Readiness probe failed: Get "http://10.244.0.9:8000/healthz": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2m23s       Normal    Killing             pod/acs730-lab4-567567b696-rxhvd    Stopping container app
+2m38s       Normal    Scheduled           pod/acs730-lab4-567567b696-tggts    Successfully assigned lab7/acs730-lab4-567567b696-tggts to acs730-control-plane
+2m37s       Normal    Pulled              pod/acs730-lab4-567567b696-tggts    Container image "acs730-lab4:v1" already present on machine
+2m37s       Normal    Created             pod/acs730-lab4-567567b696-tggts    Created container app
+2m36s       Normal    Started             pod/acs730-lab4-567567b696-tggts    Started container app
+2m33s       Warning   Unhealthy           pod/acs730-lab4-567567b696-tggts    Readiness probe failed: Get "http://10.244.0.10:8000/healthz": dial tcp 10.244.0.10:8000: connect: connection refused
+2m32s       Warning   Unhealthy           pod/acs730-lab4-567567b696-tggts    Readiness probe failed: Get "http://10.244.0.10:8000/healthz": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2m23s       Normal    Killing             pod/acs730-lab4-567567b696-tggts    Stopping container app
+5m12s       Normal    Scheduled           pod/acs730-lab4-567567b696-vj95t    Successfully assigned lab7/acs730-lab4-567567b696-vj95t to acs730-control-plane
+4m57s       Normal    Pulling             pod/acs730-lab4-567567b696-vj95t    Pulling image "acs730-lab4:v1"
+4m57s       Warning   Failed              pod/acs730-lab4-567567b696-vj95t    Failed to pull image "acs730-lab4:v1": failed to pull and unpack image "docker.io/library/acs730-lab4:v1": failed to resolve reference "docker.io/library/acs730-lab4:v1": pull access denied, repository does not exist or may require authorization: server message: insufficient_scope: authorization failed
+4m57s       Warning   Failed              pod/acs730-lab4-567567b696-vj95t    Error: ErrImagePull
+4m44s       Normal    BackOff             pod/acs730-lab4-567567b696-vj95t    Back-off pulling image "acs730-lab4:v1"
+4m44s       Warning   Failed              pod/acs730-lab4-567567b696-vj95t    Error: ImagePullBackOff
+4m33s       Normal    Pulled              pod/acs730-lab4-567567b696-vj95t    Container image "acs730-lab4:v1" already present on machine
+4m33s       Normal    Created             pod/acs730-lab4-567567b696-vj95t    Created container app
+4m33s       Normal    Started             pod/acs730-lab4-567567b696-vj95t    Started container app
+2m38s       Normal    Killing             pod/acs730-lab4-567567b696-vj95t    Stopping container app
+2m37s       Warning   Unhealthy           pod/acs730-lab4-567567b696-vj95t    Readiness probe failed: Get "http://10.244.0.5:8000/healthz": dial tcp 10.244.0.5:8000: connect: connection refused
+5m12s       Normal    SuccessfulCreate    replicaset/acs730-lab4-567567b696   Created pod: acs730-lab4-567567b696-vj95t
+5m12s       Normal    SuccessfulCreate    replicaset/acs730-lab4-567567b696   Created pod: acs730-lab4-567567b696-cddlz
+2m44s       Normal    SuccessfulCreate    replicaset/acs730-lab4-567567b696   Created pod: acs730-lab4-567567b696-qhmzt
+2m44s       Normal    SuccessfulCreate    replicaset/acs730-lab4-567567b696   Created pod: acs730-lab4-567567b696-cm97r
+2m38s       Normal    SuccessfulCreate    replicaset/acs730-lab4-567567b696   Created pod: acs730-lab4-567567b696-rxhvd
+2m38s       Normal    SuccessfulCreate    replicaset/acs730-lab4-567567b696   Created pod: acs730-lab4-567567b696-hqjtm
+2m38s       Normal    SuccessfulCreate    replicaset/acs730-lab4-567567b696   Created pod: acs730-lab4-567567b696-tggts
+2m38s       Normal    SuccessfulCreate    replicaset/acs730-lab4-567567b696   Created pod: acs730-lab4-567567b696-5hf6l
+2m23s       Normal    SuccessfulDelete    replicaset/acs730-lab4-567567b696   Deleted pod: acs730-lab4-567567b696-tggts
+2m23s       Normal    SuccessfulDelete    replicaset/acs730-lab4-567567b696   Deleted pod: acs730-lab4-567567b696-rxhvd
+2m16s       Normal    SuccessfulDelete    replicaset/acs730-lab4-567567b696   Deleted pod: acs730-lab4-567567b696-hqjtm
+2m12s       Normal    SuccessfulDelete    replicaset/acs730-lab4-567567b696   Deleted pod: acs730-lab4-567567b696-5hf6l
+2m11s       Normal    Scheduled           pod/acs730-lab4-667b6d66f-2dlq6     Successfully assigned lab7/acs730-lab4-667b6d66f-2dlq6 to acs730-control-plane
+2m10s       Normal    Pulled              pod/acs730-lab4-667b6d66f-2dlq6     Container image "acs730-lab4:v1" already present on machine
+2m10s       Normal    Created             pod/acs730-lab4-667b6d66f-2dlq6     Created container app
+2m10s       Normal    Started             pod/acs730-lab4-667b6d66f-2dlq6     Started container app
+2m6s        Normal    Scheduled           pod/acs730-lab4-667b6d66f-xbgrx     Successfully assigned lab7/acs730-lab4-667b6d66f-xbgrx to acs730-control-plane
+2m5s        Normal    Pulled              pod/acs730-lab4-667b6d66f-xbgrx     Container image "acs730-lab4:v1" already present on machine
+2m5s        Normal    Created             pod/acs730-lab4-667b6d66f-xbgrx     Created container app
+2m5s        Normal    Started             pod/acs730-lab4-667b6d66f-xbgrx     Started container app
+2m11s       Normal    SuccessfulCreate    replicaset/acs730-lab4-667b6d66f    Created pod: acs730-lab4-667b6d66f-2dlq6
+2m6s        Normal    SuccessfulCreate    replicaset/acs730-lab4-667b6d66f    Created pod: acs730-lab4-667b6d66f-xbgrx
+2m21s       Normal    Scheduled           pod/acs730-lab4-67c54df9d6-pnhr4    Successfully assigned lab7/acs730-lab4-67c54df9d6-pnhr4 to acs730-control-plane
+2m21s       Normal    Pulled              pod/acs730-lab4-67c54df9d6-pnhr4    Container image "acs730-lab4:v1" already present on machine
+2m21s       Normal    Created             pod/acs730-lab4-67c54df9d6-pnhr4    Created container app
+2m20s       Normal    Started             pod/acs730-lab4-67c54df9d6-pnhr4    Started container app
+2m2s        Normal    Killing             pod/acs730-lab4-67c54df9d6-pnhr4    Stopping container app
+2m16s       Normal    Scheduled           pod/acs730-lab4-67c54df9d6-q9fgv    Successfully assigned lab7/acs730-lab4-67c54df9d6-q9fgv to acs730-control-plane
+2m15s       Normal    Pulled              pod/acs730-lab4-67c54df9d6-q9fgv    Container image "acs730-lab4:v1" already present on machine
+2m15s       Normal    Created             pod/acs730-lab4-67c54df9d6-q9fgv    Created container app
+2m15s       Normal    Started             pod/acs730-lab4-67c54df9d6-q9fgv    Started container app
+2m6s        Normal    Killing             pod/acs730-lab4-67c54df9d6-q9fgv    Stopping container app
+2m5s        Warning   Unhealthy           pod/acs730-lab4-67c54df9d6-q9fgv    Readiness probe failed: Get "http://10.244.0.14:8000/healthz": read tcp 10.244.0.1:34348->10.244.0.14:8000: read: connection reset by peer
+2m21s       Normal    SuccessfulCreate    replicaset/acs730-lab4-67c54df9d6   Created pod: acs730-lab4-67c54df9d6-pnhr4
+2m16s       Normal    SuccessfulCreate    replicaset/acs730-lab4-67c54df9d6   Created pod: acs730-lab4-67c54df9d6-q9fgv
+2m6s        Normal    SuccessfulDelete    replicaset/acs730-lab4-67c54df9d6   Deleted pod: acs730-lab4-67c54df9d6-q9fgv
+2m2s        Normal    SuccessfulDelete    replicaset/acs730-lab4-67c54df9d6   Deleted pod: acs730-lab4-67c54df9d6-pnhr4
+5m12s       Normal    ScalingReplicaSet   deployment/acs730-lab4              Scaled up replica set acs730-lab4-567567b696 to 2
+2m44s       Normal    ScalingReplicaSet   deployment/acs730-lab4              Scaled up replica set acs730-lab4-567567b696 to 4 from 2
+2m23s       Normal    ScalingReplicaSet   deployment/acs730-lab4              Scaled down replica set acs730-lab4-567567b696 to 2 from 4
+2m21s       Normal    ScalingReplicaSet   deployment/acs730-lab4              Scaled up replica set acs730-lab4-67c54df9d6 to 1
+2m16s       Normal    ScalingReplicaSet   deployment/acs730-lab4              Scaled down replica set acs730-lab4-567567b696 to 1 from 2
+2m16s       Normal    ScalingReplicaSet   deployment/acs730-lab4              Scaled up replica set acs730-lab4-67c54df9d6 to 2 from 1
+2m12s       Normal    ScalingReplicaSet   deployment/acs730-lab4              Scaled down replica set acs730-lab4-567567b696 to 0 from 1
+2m11s       Normal    ScalingReplicaSet   deployment/acs730-lab4              Scaled up replica set acs730-lab4-667b6d66f to 1
+2m6s        Normal    ScalingReplicaSet   deployment/acs730-lab4              Scaled down replica set acs730-lab4-67c54df9d6 to 1 from 2
+2m2s        Normal    ScalingReplicaSet   deployment/acs730-lab4              (combined from similar events): Scaled down replica set acs730-lab4-67c54df9d6 to 0 from 1
+service/acs730-lab4 patched
+service/acs730-lab4 unchanged
+{"status":"ok","version":"v1"}
+

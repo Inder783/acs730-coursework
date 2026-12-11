@@ -1,0 +1,17 @@
+namespace/lab7 unchanged
+serviceaccount/lab7-deployer created
+role.rbac.authorization.k8s.io/lab7-deployer created
+rolebinding.rbac.authorization.k8s.io/lab7-deployer created
+Can patch deployments:
+yes
+Can delete deployments:
+no
+Can read secrets:
+no
+Can create namespaces:
+no
+Can delete nodes:
+no
+===== SCOPED DEPLOYMENT ACCESS =====
+NAME          READY   UP-TO-DATE   AVAILABLE   AGE
+acs730-lab4   2/2     2            2           8m27s

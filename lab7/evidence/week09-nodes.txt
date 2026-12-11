@@ -1,0 +1,2 @@
+NAME                   STATUS   ROLES           AGE   VERSION
+acs730-control-plane   Ready    control-plane   22s   v1.31.0

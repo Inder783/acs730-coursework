@@ -1,0 +1,140 @@
+Fri Dec 11 20:24:44 UTC 2026
+NAME                           READY   STATUS         RESTARTS   AGE
+acs730-lab4-567567b696-cddlz   0/1     ErrImagePull   0          30s
+acs730-lab4-567567b696-vj95t   0/1     ErrImagePull   0          30s
+Name:             acs730-lab4-567567b696-cddlz
+Namespace:        lab7
+Priority:         0
+Service Account:  default
+Node:             acs730-control-plane/172.18.0.2
+Start Time:       Fri, 11 Dec 2026 20:24:14 +0000
+Labels:           app=acs730-lab4
+                  pod-template-hash=567567b696
+Annotations:      <none>
+Status:           Pending
+IP:               10.244.0.6
+IPs:
+  IP:           10.244.0.6
+Controlled By:  ReplicaSet/acs730-lab4-567567b696
+Containers:
+  app:
+    Container ID:   
+    Image:          acs730-lab4:v1
+    Image ID:       
+    Port:           8000/TCP
+    Host Port:      0/TCP
+    State:          Waiting
+      Reason:       ErrImagePull
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     500m
+      memory:  256Mi
+    Requests:
+      cpu:      50m
+      memory:   64Mi
+    Liveness:   http-get http://:8000/healthz delay=10s timeout=1s period=10s #success=1 #failure=3
+    Readiness:  http-get http://:8000/healthz delay=2s timeout=1s period=5s #success=1 #failure=3
+    Environment Variables from:
+      acs730-lab4-config  ConfigMap  Optional: false
+    Environment:
+      APP_VERSION:  v1
+      APP_TOKEN:    <set to the key 'APP_TOKEN' in secret 'acs730-lab4-secret'>  Optional: false
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-5sqdv (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-5sqdv:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    ConfigMapOptional:       <nil>
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age                From               Message
+  ----     ------     ----               ----               -------
+  Normal   Scheduled  30s                default-scheduler  Successfully assigned lab7/acs730-lab4-567567b696-cddlz to acs730-control-plane
+  Normal   Pulling    18s (x2 over 29s)  kubelet            Pulling image "acs730-lab4:v1"
+  Warning  Failed     18s (x2 over 29s)  kubelet            Failed to pull image "acs730-lab4:v1": failed to pull and unpack image "docker.io/library/acs730-lab4:v1": failed to resolve reference "docker.io/library/acs730-lab4:v1": pull access denied, repository does not exist or may require authorization: server message: insufficient_scope: authorization failed
+  Warning  Failed     18s (x2 over 29s)  kubelet            Error: ErrImagePull
+  Normal   BackOff    6s (x2 over 29s)   kubelet            Back-off pulling image "acs730-lab4:v1"
+  Warning  Failed     6s (x2 over 29s)   kubelet            Error: ImagePullBackOff
+
+
+Name:             acs730-lab4-567567b696-vj95t
+Namespace:        lab7
+Priority:         0
+Service Account:  default
+Node:             acs730-control-plane/172.18.0.2
+Start Time:       Fri, 11 Dec 2026 20:24:14 +0000
+Labels:           app=acs730-lab4
+                  pod-template-hash=567567b696
+Annotations:      <none>
+Status:           Pending
+IP:               10.244.0.5
+IPs:
+  IP:           10.244.0.5
+Controlled By:  ReplicaSet/acs730-lab4-567567b696
+Containers:
+  app:
+    Container ID:   
+    Image:          acs730-lab4:v1
+    Image ID:       
+    Port:           8000/TCP
+    Host Port:      0/TCP
+    State:          Waiting
+      Reason:       ErrImagePull
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     500m
+      memory:  256Mi
+    Requests:
+      cpu:      50m
+      memory:   64Mi
+    Liveness:   http-get http://:8000/healthz delay=10s timeout=1s period=10s #success=1 #failure=3
+    Readiness:  http-get http://:8000/healthz delay=2s timeout=1s period=5s #success=1 #failure=3
+    Environment Variables from:
+      acs730-lab4-config  ConfigMap  Optional: false
+    Environment:
+      APP_VERSION:  v1
+      APP_TOKEN:    <set to the key 'APP_TOKEN' in secret 'acs730-lab4-secret'>  Optional: false
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-n78x6 (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-n78x6:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    ConfigMapOptional:       <nil>
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age                From               Message
+  ----     ------     ----               ----               -------
+  Normal   Scheduled  30s                default-scheduler  Successfully assigned lab7/acs730-lab4-567567b696-vj95t to acs730-control-plane
+  Normal   Pulling    15s (x2 over 29s)  kubelet            Pulling image "acs730-lab4:v1"
+  Warning  Failed     15s (x2 over 29s)  kubelet            Failed to pull image "acs730-lab4:v1": failed to pull and unpack image "docker.io/library/acs730-lab4:v1": failed to resolve reference "docker.io/library/acs730-lab4:v1": pull access denied, repository does not exist or may require authorization: server message: insufficient_scope: authorization failed
+  Warning  Failed     15s (x2 over 29s)  kubelet            Error: ErrImagePull
+  Normal   BackOff    2s (x2 over 29s)   kubelet            Back-off pulling image "acs730-lab4:v1"
+  Warning  Failed     2s (x2 over 29s)   kubelet            Error: ImagePullBackOff
