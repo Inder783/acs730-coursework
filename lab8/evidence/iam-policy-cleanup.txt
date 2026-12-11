@@ -1,0 +1,3 @@
+Delete policy exit code: 0
+
+An error occurred (NoSuchEntity) when calling the GetPolicy operation: Policy arn:aws:iam::622080298024:policy/acs730-lab8-deploy was not found.
