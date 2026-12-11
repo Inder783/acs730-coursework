@@ -69,3 +69,77 @@ Run from the repository root:
 Deployment uses a namespace-scoped ServiceAccount rather than
 cluster-admin. The remaining deployment and rollback results
 will be documented after the pipeline tests.
+
+### 4. Why a GitHub-hosted runner cannot reach the cluster
+
+The kind Kubernetes API is exposed on the EC2 workstation
+through a loopback address (127.0.0.1). It has no publicly
+reachable API endpoint or inbound network path from GitHub-hosted
+runners. Providing a token does not solve this network
+reachability problem.
+
+The self-hosted runner runs directly on the workstation and
+can access the local Kubernetes API and Docker. The CI validation
+workflow can use ubuntu-latest because it only validates files
+and does not need access to the running cluster.
+
+### 5. Self-hosted runner security and residual risk
+
+A self-hosted runner executes workflow commands on the
+workstation as ec2-user. An untrusted pull request could
+potentially execute malicious commands and access workstation
+resources, Docker and AWS instance profile credentials.
+
+Security controls:
+
+- Deployment workflow is restricted to main.
+- No pull_request trigger for the deployment workflow.
+- Pull request validation uses a GitHub-hosted runner.
+- A dedicated lab7 runner label is used.
+- Kubernetes deployment uses a namespace-scoped ServiceAccount.
+- GitHub workflow permissions are restricted to contents: read.
+- The deployer token is short-lived.
+- The runner will be deregistered after the lab.
+
+Residual risk: A malicious or compromised commit merged into
+main could still execute commands on the workstation and access
+Docker, local credentials or the AWS instance profile.
+Kubernetes RBAC does not eliminate host-level security risks.
+
+## RBAC verification
+
+| Permission | Result |
+|---|---|
+| Patch deployments | Yes |
+| Delete deployments | No |
+| Read secrets | No |
+| Create namespaces | No |
+| Delete nodes | No |
+
+## Deployment and rollback results
+
+The initial deployment succeeded through pull request #17.
+
+Pull request #18 deliberately changed the readiness probe to
+/not-a-real-path. Manifest validation passed, but the deployment
+workflow failed at the rollout gate after 120 seconds with exit
+code 1.
+
+The two original pods remained ready while the new pod was
+running but not ready. The application health endpoint continued
+to return status ok.
+
+The restricted deployer successfully rolled back to revision 8.
+The readiness probe returned to /healthz and the Deployment
+recovered to 2/2 ready replicas.
+
+Rollback changed the running cluster but did not change Git.
+Pull request #19 restored the correct readiness probe in the
+repository, and the subsequent deployment completed successfully.
+
+## Workflow evidence
+
+- Successful deployment: https://github.com/Inder783/acs730-coursework/actions/runs/48870725430
+- Failed deployment: https://github.com/Inder783/acs730-coursework/actions/runs/48871800028
+- Recovery deployment: https://github.com/Inder783/acs730-coursework/actions/runs/48872908758
+
