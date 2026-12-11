@@ -1,0 +1,8 @@
+tfsec	fail	4s	https://github.com/Inder783/acs730-coursework/actions/runs/48877428898/job/150309724969
+build	pass	16s	https://github.com/Inder783/acs730-coursework/actions/runs/48877428999/job/150309828717
+build / build	pass	27s	https://github.com/Inder783/acs730-coursework/actions/runs/48877428899/job/150309851509
+lint	pass	8s	https://github.com/Inder783/acs730-coursework/actions/runs/48877428999/job/150309724760
+smoke	pass	11s	https://github.com/Inder783/acs730-coursework/actions/runs/48877428899/job/150310144648
+summary	pass	3s	https://github.com/Inder783/acs730-coursework/actions/runs/48877428899/job/150310280074
+test (3.11)	pass	9s	https://github.com/Inder783/acs730-coursework/actions/runs/48877428899/job/150309725055
+test (3.12)	pass	10s	https://github.com/Inder783/acs730-coursework/actions/runs/48877428899/job/150309725527
