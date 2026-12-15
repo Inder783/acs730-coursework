@@ -1,0 +1,4 @@
+Dec 15 01:39:06 ip-172-31-18-153.ec2.internal systemd[1]: Starting acs730-metrics.service - Publish ACS730 Kubernetes metrics...
+Dec 15 01:39:07 ip-172-31-18-153.ec2.internal bash[35392]: Tue Dec 15 01:39:07 UTC 2026 Published AvailableReplicas=2
+Dec 15 01:39:07 ip-172-31-18-153.ec2.internal systemd[1]: acs730-metrics.service: Deactivated successfully.
+Dec 15 01:39:07 ip-172-31-18-153.ec2.internal systemd[1]: Finished acs730-metrics.service - Publish ACS730 Kubernetes metrics.

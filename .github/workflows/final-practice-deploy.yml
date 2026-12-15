@@ -1,7 +1,6 @@
 name: Final Practice Deploy
 
-# This workflow runs, goes green, and is not doing two of the jobs it appears
-# to be doing. Tasks 3 and 4.
+# Blocking Terraform security gate and verified Kubernetes deployment.
 
 on:
   push:
@@ -9,6 +8,8 @@ on:
     paths:
       - 'final-practice/**'
       - '.github/workflows/final-practice-deploy.yml'
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -20,7 +21,7 @@ concurrency:
 
 jobs:
   policy-gate:
-    name: security scan
+    name: final-practice-security
     runs-on: ubuntu-latest
     env:
       TFSEC_VERSION: v1.28.14
@@ -51,6 +52,7 @@ jobs:
   deploy:
     name: deploy to kubernetes
     needs: policy-gate
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     runs-on: self-hosted
     env:
       KUBECONFIG: /home/ec2-user/.kube/config
@@ -66,10 +68,21 @@ jobs:
       - name: Load the image into the kind cluster
         run: kind load docker-image "$IMAGE" --name "$CLUSTER"
 
+      - name: Record previous successful revision
+        id: previous
+        run: |
+          if kubectl -n "$NS" get deployment acs730-web >/dev/null 2>&1; then
+            kubectl -n "$NS" rollout status deployment/acs730-web --timeout=60s
+            REVISION=$(kubectl -n "$NS" get deployment acs730-web -o jsonpath='{.metadata.annotations.deployment\.kubernetes\.io/revision}')
+            echo "revision=$REVISION" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Apply manifests
         run: |
           kubectl apply -f final-practice/k8s/namespace.yaml
-          kubectl apply -f final-practice/k8s/
+          kubectl apply -f final-practice/k8s/configmap.yaml
+          kubectl apply -f final-practice/k8s/service.yaml
+          kubectl set image -f final-practice/k8s/deployment.yaml "web=$IMAGE" --local -o yaml | kubectl apply -f -
 
       - name: Update the Deployment to this commit's image
         run: kubectl -n "$NS" set image deployment/acs730-web "web=$IMAGE"
@@ -90,7 +103,12 @@ jobs:
       - name: Rollback failed deployment
         if: ${{ failure() && (steps.rollout.outcome == 'failure' || steps.smoke.outcome == 'failure') }}
         run: |
-          kubectl -n "$NS" rollout undo deployment/acs730-web
+          REVISION="${{ steps.previous.outputs.revision }}"
+          if [ -z "$REVISION" ]; then
+            echo "No previous successful revision exists"
+            exit 1
+          fi
+          kubectl -n "$NS" rollout undo deployment/acs730-web --to-revision="$REVISION"
           kubectl -n "$NS" rollout status deployment/acs730-web --timeout=120s
 
       - name: Diagnostics on failure

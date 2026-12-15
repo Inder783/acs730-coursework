@@ -1,0 +1,9 @@
+[Unit]
+Description=Publish ACS730 Kubernetes metrics
+
+[Service]
+Type=oneshot
+User=ec2-user
+Environment=HOME=/home/ec2-user
+Environment=PATH=/usr/local/bin:/usr/bin:/bin
+ExecStart=/usr/bin/bash /home/ec2-user/acs730-coursework/final-practice/monitoring/publish-metric.sh
