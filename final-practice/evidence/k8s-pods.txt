@@ -1,0 +1,3 @@
+NAME                          READY   STATUS    RESTARTS   AGE   IP           NODE                   NOMINATED NODE   READINESS GATES
+acs730-web-66c6c6fdb4-dmk8s   1/1     Running   0          5s    10.244.0.5   acs730-control-plane   <none>           <none>
+acs730-web-66c6c6fdb4-n64jd   1/1     Running   0          5s    10.244.0.6   acs730-control-plane   <none>           <none>

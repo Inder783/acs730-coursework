@@ -42,6 +42,17 @@ variable "app_port" {
   default     = 8000
 }
 
+
+variable "trusted_cidr" {
+  description = "Trusted IPv4 CIDR permitted to access NodePort 30080."
+  type        = string
+
+  validation {
+    condition     = can(cidrnetmask(var.trusted_cidr)) && try(tonumber(split("/", var.trusted_cidr)[1]) > 0, false)
+    error_message = "Provide a valid restricted IPv4 CIDR."
+  }
+}
+
 locals {
   common_tags = {
     Project   = var.project
@@ -76,11 +87,11 @@ resource "aws_security_group" "app" {
   vpc_id      = aws_vpc.app.id
 
   ingress {
-    description = "Application and node ports"
-    from_port   = 0
-    to_port     = 65535
+    description = "NodePort access from trusted network"
+    from_port   = 30080
+    to_port     = 30080
     protocol    = "tcp"
-    cidr_blocks = ["0.0.0.0/0"]
+    cidr_blocks = [var.trusted_cidr]
   }
 
   egress {
