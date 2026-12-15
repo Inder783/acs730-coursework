@@ -1,0 +1,10 @@
+[Unit]
+Description=Publish ACS730 metrics every minute
+
+[Timer]
+OnCalendar=*-*-* *:*:00
+AccuracySec=1s
+Unit=acs730-metrics.service
+
+[Install]
+WantedBy=timers.target

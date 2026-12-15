@@ -11,23 +11,23 @@ https://github.com/aquasecurity/tfsec/discussions/1994
 ======================================================
   timings
   ──────────────────────────────────────────
-  disk i/o             27.739µs
-  parsing              873.467µs
-  adaptation           129.851µs
-  checks               7.683134ms
-  total                8.714191ms
+  disk i/o             86.091µs
+  parsing              4.120092ms
+  adaptation           6.270483ms
+  checks               12.767412ms
+  total                23.244078ms
 
   counts
   ──────────────────────────────────────────
   modules downloaded   0
   modules processed    1
-  blocks processed     13
-  files read           1
+  blocks processed     17
+  files read           2
 
   results
   ──────────────────────────────────────────
-  passed               3
-  ignored              4
+  passed               5
+  ignored              5
   critical             0
   high                 0
   medium               0
