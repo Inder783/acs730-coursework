@@ -1,0 +1,15 @@
+groups:
+  - name: acs730-final
+    rules:
+      - alert: ACS730DeploymentUnavailable
+        expr: |
+          kube_deployment_status_replicas_available{
+            namespace="acs730-final",
+            deployment="acs730-web"
+          } < 2
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "ACS730 deployment has insufficient available replicas"
+          description: "Fewer than two application replicas have been available for one minute."
