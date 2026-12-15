@@ -1,0 +1,28 @@
+namespace/acs730-rollback-test created
+deployment.apps/rollback-test created
+configmap/acs730-web-config created
+Warning: resource configmaps/kube-root-ca.crt is missing the kubectl.kubernetes.io/last-applied-configuration annotation which is required by kubectl apply. kubectl apply should only be used on resources created declaratively by either kubectl create --save-config or kubectl apply. The missing annotation will be patched automatically.
+configmap/kube-root-ca.crt configured
+===== VERIFY GOOD DEPLOYMENT =====
+Waiting for deployment "rollback-test" rollout to finish: 0 of 2 updated replicas are available...
+Waiting for deployment "rollback-test" rollout to finish: 1 of 2 updated replicas are available...
+deployment "rollback-test" successfully rolled out
+Previous successful revision: 1
+Previous successful image: acs730-web:bd574a6a50b438097bd6b5837f6ac97cc3e23d44
+===== INTRODUCE CONTROLLED FAILURE =====
+deployment.apps/rollback-test image updated
+Waiting for deployment spec update to be observed...
+Waiting for deployment "rollback-test" rollout to finish: 1 out of 2 new replicas have been updated...
+error: timed out waiting for the condition
+PASS: Broken rollout correctly detected
+===== RESTORE PREVIOUS REVISION =====
+deployment.apps/rollback-test rolled back
+Waiting for deployment "rollback-test" rollout to finish: 1 old replicas are pending termination...
+deployment "rollback-test" successfully rolled out
+Restored image: acs730-web:bd574a6a50b438097bd6b5837f6ac97cc3e23d44
+PASS: Previous successful image restored
+===== VERIFY ORIGINAL APPLICATION =====
+{"status":"ok"}
+
+===== ROLLBACK TEST PASSED =====
+namespace "acs730-rollback-test" deleted

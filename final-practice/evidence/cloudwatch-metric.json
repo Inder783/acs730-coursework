@@ -1,0 +1,18 @@
+{
+    "Metrics": [
+        {
+            "Namespace": "ACS730/FinalPractice",
+            "MetricName": "AvailableReplicas",
+            "Dimensions": [
+                {
+                    "Name": "Deployment",
+                    "Value": "acs730-web"
+                },
+                {
+                    "Name": "Namespace",
+                    "Value": "acs730-final"
+                }
+            ]
+        }
+    ]
+}
